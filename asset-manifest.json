@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Campulse/static/css/main.752307fe.css",
+    "main.js": "/Campulse/static/js/main.48ce125c.js",
+    "index.html": "/Campulse/index.html",
+    "main.752307fe.css.map": "/Campulse/static/css/main.752307fe.css.map",
+    "main.48ce125c.js.map": "/Campulse/static/js/main.48ce125c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.752307fe.css",
+    "static/js/main.48ce125c.js"
+  ]
+}
